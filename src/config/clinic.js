@@ -63,7 +63,7 @@ export const clinicConfig = {
 
   images: {
     doctorHero: 'images/doctor-prachi.jpg',
-    doctorAbout: 'images/doctor-prachi-about.jpg',
+    doctorAbout: 'images/doctor-prachi-about.png',
     gallery: [
       {
         src: 'images/clinic-exterior.jpg',
