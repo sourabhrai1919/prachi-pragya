@@ -41,10 +41,22 @@ export default function Hero() {
               Call Now · {contact.phoneDisplay}
             </a>
           </div>
-          <p className="hero-eyebrow">
-            <MapPin size={14} aria-hidden="true" />
-            {clinic.area}
-          </p>
+          <div className="hero-location-row">
+            <p className="hero-eyebrow">
+              <MapPin size={14} aria-hidden="true" />
+              {clinic.area}
+            </p>
+            <a
+              className="hero-maps-link"
+              href="https://maps.app.goo.gl/rcd7Hq9FZwSzHRYD8"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Kankarbagh, Patna in Google Maps"
+            >
+              <MapPin size={15} aria-hidden="true" />
+              <span>Google Maps</span>
+            </a>
+          </div>
           <p className="hero-timing">
             Consultations: {clinic.timings}
           </p>

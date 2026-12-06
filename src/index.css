@@ -503,6 +503,33 @@ button {
   margin-bottom: 14px;
 }
 
+.hero-location-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+
+.hero-location-row .hero-eyebrow {
+  margin-bottom: 14px;
+}
+
+.hero-maps-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 14px;
+  color: var(--color-teal-dark);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hero-maps-link:hover {
+  color: var(--color-teal);
+  text-decoration: underline;
+}
+
 .hero-title {
   font-size: clamp(2.15rem, 8vw, 3.3rem);
   font-weight: 600;
