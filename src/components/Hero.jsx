@@ -23,10 +23,6 @@ export default function Hero() {
     <section id="home" className="hero">
       <div className="container hero-grid">
         <div className="hero-text">
-          <p className="hero-eyebrow">
-            <MapPin size={14} aria-hidden="true" />
-            {clinic.area}
-          </p>
           <h1 className="hero-title">{doctor.name}</h1>
           <p className="hero-quals">{doctor.qualifications}</p>
           <p className="hero-tagline">Specialist Orthodontic Care in Patna</p>
@@ -45,6 +41,10 @@ export default function Hero() {
               Call Now · {contact.phoneDisplay}
             </a>
           </div>
+          <p className="hero-eyebrow">
+            <MapPin size={14} aria-hidden="true" />
+            {clinic.area}
+          </p>
           <p className="hero-timing">
             Consultations: {clinic.timings}
           </p>

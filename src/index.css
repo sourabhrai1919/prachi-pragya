@@ -277,21 +277,19 @@ button {
 /* ---------- Navbar ---------- */
 
 .navbar {
-  position: sticky;
-  top: 0;
+  position: absolute;
+  inset: 0 0 auto;
   z-index: 100;
-  background: rgba(250, 250, 247, 0.92);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--color-border);
+  pointer-events: none;
 }
 
 .navbar-inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 12px;
-  min-height: var(--nav-height);
+  min-height: 0;
+  padding-top: 14px;
 }
 
 .brand {
@@ -340,8 +338,10 @@ button {
   text-overflow: ellipsis;
 }
 
-.nav-links {
-  display: none;
+.nav-links,
+.nav-book,
+.nav-icon-cta {
+  display: none !important;
 }
 
 .nav-link {
@@ -382,6 +382,7 @@ button {
   display: flex;
   align-items: center;
   gap: 8px;
+  pointer-events: auto;
 }
 
 .nav-book {
@@ -424,14 +425,14 @@ button {
 
 .nav-backdrop {
   position: fixed;
-  inset: var(--nav-height) 0 0 0;
+  inset: 64px 0 0 0;
   z-index: 90;
   background: rgba(36, 49, 45, 0.32);
 }
 
 .nav-menu {
   position: fixed;
-  top: var(--nav-height);
+  top: 64px;
   left: 0;
   right: 0;
   z-index: 95;
@@ -478,7 +479,7 @@ button {
 .hero {
   position: relative;
   overflow: hidden;
-  padding-block: 44px 56px;
+  padding-block: 14px 56px;
   background:
     radial-gradient(420px 320px at 88% -6%, rgba(220, 234, 227, 0.9), transparent 70%),
     radial-gradient(380px 300px at -10% 108%, rgba(244, 239, 230, 0.9), transparent 70%),
@@ -1311,7 +1312,7 @@ button {
   }
 
   .hero {
-    padding-block: 64px 76px;
+    padding-block: 18px 76px;
   }
 
   .mobile-cta {
@@ -1330,20 +1331,8 @@ button {
 }
 
 @media (min-width: 900px) {
-  .nav-links {
-    display: flex;
-    align-items: center;
-  }
-
-  .nav-book {
+  .nav-toggle {
     display: inline-flex;
-  }
-
-  .nav-icon-cta,
-  .nav-toggle,
-  .nav-menu,
-  .nav-backdrop {
-    display: none;
   }
 
   .hero-grid {

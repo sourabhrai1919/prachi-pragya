@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import { Menu, MessageCircle, X } from 'lucide-react';
-import { clinicConfig, whatsappLink } from '../config/clinic';
+import { Menu, X } from 'lucide-react';
+import { whatsappLink } from '../config/clinic';
 
 const LINKS = [
   { id: 'home', label: 'Home' },
@@ -42,44 +42,7 @@ export default function Navbar() {
   return (
     <header className="navbar">
       <div className="container navbar-inner">
-        <a href="#home" className="brand" onClick={() => setOpen(false)}>
-          <img className="brand-avatar" src="/images/doctor-prachi.jpg" alt="" />
-          <span className="brand-text">
-            <span className="brand-name">{clinicConfig.doctor.name}</span>
-            <span className="brand-sub">{clinicConfig.doctor.qualifications}</span>
-          </span>
-        </a>
-
-        <nav className="nav-links" aria-label="Primary navigation">
-          {LINKS.map((link) => (
-            <a
-              key={link.id}
-              href={`#${link.id}`}
-              className={`nav-link${active === link.id ? ' is-active' : ''}`}
-            >
-              {link.label}
-            </a>
-          ))}
-        </nav>
-
         <div className="nav-actions">
-          <a
-            className="btn btn-primary nav-book"
-            href={whatsappLink()}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Book Appointment
-          </a>
-          <a
-            className="nav-icon-cta"
-            href={whatsappLink()}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Book appointment on WhatsApp"
-          >
-            <MessageCircle size={20} />
-          </a>
           <button
             type="button"
             className="nav-toggle"
