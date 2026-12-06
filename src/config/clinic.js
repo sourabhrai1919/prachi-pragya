@@ -58,7 +58,7 @@ export const clinicConfig = {
     // Paste the real Google Maps link here when available, for example:
     //   googleMapsUrl: 'https://maps.app.goo.gl/xxxxxxxx'
     // While this is empty, the "View on Google Maps" button stays hidden.
-    googleMapsUrl: '',
+    googleMapsUrl: 'https://maps.app.goo.gl/rcd7Hq9FZwSzHRYD8',
   },
 
   images: {
