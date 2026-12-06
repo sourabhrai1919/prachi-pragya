@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { Menu, MessageCircle, X } from 'lucide-react';
-import Logo from './Logo';
 import { clinicConfig, whatsappLink } from '../config/clinic';
 
 const LINKS = [
@@ -44,7 +43,7 @@ export default function Navbar() {
     <header className="navbar">
       <div className="container navbar-inner">
         <a href="#home" className="brand" onClick={() => setOpen(false)}>
-          <Logo size={38} />
+          <img className="brand-avatar" src="/images/doctor-prachi.jpg" alt="" />
           <span className="brand-text">
             <span className="brand-name">{clinicConfig.doctor.name}</span>
             <span className="brand-sub">{clinicConfig.doctor.qualifications}</span>

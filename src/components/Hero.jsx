@@ -15,7 +15,7 @@ export default function Hero() {
 
   const stats = [
     { icon: Award, value: doctor.experienceOverall, label: 'of Experience' },
-    { icon: GraduationCap, value: 'MDS', label: 'in Orthodontics' },
+    { icon: GraduationCap, value: 'PhD', label: 'in Orthodontics' },
     { icon: ShieldCheck, value: 'Registered', label: 'Dental Professional' },
   ];
 
@@ -30,10 +30,6 @@ export default function Hero() {
           <h1 className="hero-title">{doctor.name}</h1>
           <p className="hero-quals">{doctor.qualifications}</p>
           <p className="hero-tagline">Specialist Orthodontic Care in Patna</p>
-          <p className="hero-support">
-            Committed to providing personalised orthodontic care with a focus on healthy
-            smiles and confident living.
-          </p>
           <div className="hero-buttons">
             <a
               className="btn btn-primary btn-lg"
@@ -46,11 +42,11 @@ export default function Hero() {
             </a>
             <a className="btn btn-outline btn-lg" href={telLink}>
               <Phone size={19} aria-hidden="true" />
-              Call Now
+              Call Now · {contact.phoneDisplay}
             </a>
           </div>
           <p className="hero-timing">
-            Consultations: {clinic.timings} · {contact.phoneDisplay}
+            Consultations: {clinic.timings}
           </p>
         </div>
 

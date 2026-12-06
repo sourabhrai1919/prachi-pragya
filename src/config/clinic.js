@@ -16,7 +16,7 @@
 export const clinicConfig = {
   doctor: {
     name: 'Dr. Prachi Pragya',
-    qualifications: 'BDS, MDS – Orthodontics',
+    qualifications: 'BDS, MDS, PhD – Orthodontics',
     specialisation: 'Orthodontist',
     experienceOverall: '8 Years',
     experienceSpecialist: '2 Years',
@@ -83,12 +83,6 @@ export const clinicConfig = {
         alt: 'Dental treatment room',
         label: 'Treatment Room',
         icon: 'stethoscope',
-      },
-      {
-        src: 'images/doctor-prachi.jpg',
-        alt: 'Dr. Prachi Pragya, Orthodontist',
-        label: "Doctor's Photograph",
-        icon: 'user',
       },
       {
         src: 'images/clinic-additional.jpg',
